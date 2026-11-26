@@ -1,0 +1,756 @@
+{
+  "base_instance_id": "S16_L_01",
+  "base_seed": 202611260031,
+  "disturbance_type": "failure_only",
+  "due_pressure": "loose",
+  "event_seed": 0,
+  "events": [
+    {
+      "id": "E01_FAILURE",
+      "machine": 7,
+      "origin": "synthetic",
+      "repair_end": 74,
+      "time": 43,
+      "type": "failure"
+    }
+  ],
+  "generator_donor_sha256": "687a38c3d0b8f14b2a73cc92c4bc0f44e8616dec9e762c481e061d9cd7b8b5ef",
+  "horizon_H0": 122,
+  "jobs": [
+    {
+      "agent": 0,
+      "due": 112,
+      "durations": [
+        18,
+        6,
+        4,
+        13,
+        3,
+        9
+      ],
+      "eligibility": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "job": 0,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        6,
+        5,
+        0,
+        4,
+        1,
+        7
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 120,
+      "durations": [
+        3,
+        11,
+        11,
+        14,
+        7,
+        11
+      ],
+      "eligibility": [
+        [
+          2,
+          7
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6
+        ],
+        [
+          4
+        ]
+      ],
+      "job": 1,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        7,
+        0,
+        5,
+        3,
+        6,
+        4
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 112,
+      "durations": [
+        20,
+        10,
+        12,
+        1,
+        6,
+        4
+      ],
+      "eligibility": [
+        [
+          7
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "job": 2,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        7,
+        1,
+        0,
+        3,
+        2,
+        5
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 99,
+      "durations": [
+        2,
+        14,
+        10,
+        6,
+        2,
+        13
+      ],
+      "eligibility": [
+        [
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "job": 3,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        4,
+        5,
+        2,
+        0,
+        6,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 129,
+      "durations": [
+        16,
+        10,
+        5,
+        7,
+        15,
+        8
+      ],
+      "eligibility": [
+        [
+          3,
+          5
+        ],
+        [
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          7
+        ],
+        [
+          2
+        ]
+      ],
+      "job": 4,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        3,
+        5,
+        4,
+        0,
+        7,
+        2
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 160,
+      "durations": [
+        20,
+        20,
+        11,
+        5,
+        10,
+        10
+      ],
+      "eligibility": [
+        [
+          7
+        ],
+        [
+          6
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0
+        ]
+      ],
+      "job": 5,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        7,
+        6,
+        3,
+        2,
+        4,
+        0
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 120,
+      "durations": [
+        8,
+        4,
+        16,
+        16,
+        1,
+        12
+      ],
+      "eligibility": [
+        [
+          4,
+          5
+        ],
+        [
+          7
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "job": 6,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        4,
+        7,
+        2,
+        3,
+        6,
+        1
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 133,
+      "durations": [
+        19,
+        11,
+        12,
+        12,
+        8,
+        1
+      ],
+      "eligibility": [
+        [
+          3,
+          4
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          6
+        ],
+        [
+          5
+        ]
+      ],
+      "job": 7,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        3,
+        4,
+        1,
+        2,
+        6,
+        5
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 133,
+      "durations": [
+        14,
+        10,
+        11,
+        12,
+        12,
+        4
+      ],
+      "eligibility": [
+        [
+          6
+        ],
+        [
+          0
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ],
+        [
+          4
+        ]
+      ],
+      "job": 8,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        6,
+        0,
+        5,
+        3,
+        7,
+        4
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 89,
+      "durations": [
+        5,
+        1,
+        12,
+        2,
+        2,
+        20
+      ],
+      "eligibility": [
+        [
+          2,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "job": 9,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        2,
+        1,
+        0,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 154,
+      "durations": [
+        11,
+        3,
+        10,
+        17,
+        16,
+        16
+      ],
+      "eligibility": [
+        [
+          5,
+          7
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "job": 10,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        5,
+        3,
+        0,
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 150,
+      "durations": [
+        18,
+        1,
+        20,
+        15,
+        4,
+        13
+      ],
+      "eligibility": [
+        [
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1
+        ]
+      ],
+      "job": 11,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        6,
+        4,
+        2,
+        7,
+        0,
+        1
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 143,
+      "durations": [
+        10,
+        1,
+        18,
+        8,
+        17,
+        14
+      ],
+      "eligibility": [
+        [
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "job": 12,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        0,
+        2,
+        4,
+        5,
+        3,
+        6
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 185,
+      "durations": [
+        12,
+        14,
+        15,
+        18,
+        19,
+        10
+      ],
+      "eligibility": [
+        [
+          1
+        ],
+        [
+          7
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 13,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        1,
+        7,
+        2,
+        6,
+        5,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 150,
+      "durations": [
+        19,
+        12,
+        11,
+        1,
+        19,
+        9
+      ],
+      "eligibility": [
+        [
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          6
+        ],
+        [
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "job": 14,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        7,
+        4,
+        3,
+        6,
+        2,
+        0
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 68,
+      "durations": [
+        7,
+        14,
+        4,
+        1,
+        3,
+        3
+      ],
+      "eligibility": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          7
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "job": 15,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        5,
+        1,
+        3,
+        2,
+        7,
+        0
+      ]
+    }
+  ],
+  "machine_count": 8,
+  "ownership": "low_overlap",
+  "scenario_id": "S16_L_01_failure_only_s0",
+  "size": 16,
+  "study_block": "small"
+}

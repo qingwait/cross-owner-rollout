@@ -1,0 +1,814 @@
+{
+  "base_instance_id": "B086",
+  "disturbance_type": "insertion_only",
+  "due_pressure": "tight",
+  "events": [
+    {
+      "id": "E02_ARRIVAL",
+      "job": 16,
+      "origin": "synthetic",
+      "time": 49,
+      "type": "arrival"
+    }
+  ],
+  "extensions_origin": "synthetic; not public/industrial observations",
+  "horizon_H0": 121,
+  "jobs": [
+    {
+      "agent": 0,
+      "due": 64,
+      "durations": [
+        18,
+        15,
+        4,
+        2,
+        11,
+        5
+      ],
+      "eligibility": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "job": 0,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        4,
+        7,
+        5,
+        6,
+        0,
+        1
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 78,
+      "durations": [
+        14,
+        20,
+        3,
+        11,
+        15,
+        4
+      ],
+      "eligibility": [
+        [
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 1,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        6,
+        2,
+        7,
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 78,
+      "durations": [
+        15,
+        16,
+        5,
+        4,
+        12,
+        15
+      ],
+      "eligibility": [
+        [
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "job": 2,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        1,
+        4,
+        3,
+        2,
+        0,
+        5
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 69,
+      "durations": [
+        16,
+        15,
+        7,
+        10,
+        10,
+        2
+      ],
+      "eligibility": [
+        [
+          1,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          0
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          7
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "job": 3,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        1,
+        4,
+        0,
+        2,
+        7,
+        6
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 67,
+      "durations": [
+        8,
+        1,
+        12,
+        4,
+        18,
+        15
+      ],
+      "eligibility": [
+        [
+          1
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          7
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 4,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        1,
+        4,
+        6,
+        5,
+        7,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 50,
+      "durations": [
+        3,
+        2,
+        4,
+        5,
+        20,
+        9
+      ],
+      "eligibility": [
+        [
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          7
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ]
+      ],
+      "job": 5,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        4,
+        3,
+        0,
+        7,
+        5,
+        6
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 84,
+      "durations": [
+        8,
+        5,
+        3,
+        20,
+        20,
+        17
+      ],
+      "eligibility": [
+        [
+          2
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 6,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        2,
+        6,
+        7,
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 52,
+      "durations": [
+        7,
+        3,
+        5,
+        11,
+        18,
+        1
+      ],
+      "eligibility": [
+        [
+          2,
+          4
+        ],
+        [
+          7
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 7,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        4,
+        7,
+        0,
+        6,
+        2,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 94,
+      "durations": [
+        12,
+        10,
+        11,
+        20,
+        16,
+        12
+      ],
+      "eligibility": [
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "job": 8,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        0,
+        4,
+        1,
+        3,
+        2,
+        5
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 56,
+      "durations": [
+        1,
+        18,
+        5,
+        8,
+        12,
+        4
+      ],
+      "eligibility": [
+        [
+          4,
+          7
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 9,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        7,
+        5,
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 87,
+      "durations": [
+        19,
+        10,
+        11,
+        9,
+        15,
+        11
+      ],
+      "eligibility": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "job": 10,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        0,
+        5,
+        2,
+        7,
+        3,
+        4
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 50,
+      "durations": [
+        5,
+        12,
+        15,
+        1,
+        5,
+        5
+      ],
+      "eligibility": [
+        [
+          3,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "job": 11,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        7,
+        6,
+        3,
+        2,
+        0,
+        5
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 80,
+      "durations": [
+        16,
+        11,
+        14,
+        4,
+        7,
+        17
+      ],
+      "eligibility": [
+        [
+          6,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "job": 12,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        7,
+        4,
+        3,
+        5,
+        0,
+        1
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 60,
+      "durations": [
+        10,
+        3,
+        6,
+        5,
+        20,
+        8
+      ],
+      "eligibility": [
+        [
+          3,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "job": 13,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        3,
+        4,
+        1,
+        7,
+        6,
+        0
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 72,
+      "durations": [
+        17,
+        11,
+        3,
+        20,
+        6,
+        5
+      ],
+      "eligibility": [
+        [
+          2
+        ],
+        [
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "job": 14,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        2,
+        7,
+        1,
+        6,
+        4,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 78,
+      "durations": [
+        4,
+        6,
+        19,
+        10,
+        11,
+        17
+      ],
+      "eligibility": [
+        [
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          7
+        ],
+        [
+          6
+        ]
+      ],
+      "job": 15,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        5,
+        2,
+        3,
+        0,
+        7,
+        6
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 107,
+      "durations": [
+        1,
+        18,
+        5,
+        8,
+        12,
+        4
+      ],
+      "eligibility": [
+        [
+          7
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 16,
+      "origin": "synthetic_urgent_clone",
+      "release": 49,
+      "route": [
+        7,
+        5,
+        0,
+        2,
+        1,
+        3
+      ],
+      "template_job": 9
+    }
+  ],
+  "machine_count": 8,
+  "ownership": "LOW",
+  "scenario_id": "B086_insertion_only_s1",
+  "seed": 1,
+  "size": "large",
+  "source_scenario_id": "B086_LOW",
+  "source_sha256": "f5955bbe480412a3d2cd49f573ff0ddae1d2497b1f328c5822bb2dd3216b78d2",
+  "source_split": "dev",
+  "split": "development"
+}

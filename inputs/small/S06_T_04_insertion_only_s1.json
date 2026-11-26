@@ -1,0 +1,268 @@
+{
+  "base_instance_id": "S06_T_04",
+  "base_seed": 202611260004,
+  "disturbance_type": "insertion_only",
+  "due_pressure": "tight",
+  "event_seed": 1,
+  "events": [
+    {
+      "id": "E02_ARRIVAL",
+      "job": 6,
+      "origin": "synthetic",
+      "time": 19,
+      "type": "arrival"
+    }
+  ],
+  "generator_donor_sha256": "687a38c3d0b8f14b2a73cc92c4bc0f44e8616dec9e762c481e061d9cd7b8b5ef",
+  "horizon_H0": 47,
+  "jobs": [
+    {
+      "agent": 0,
+      "due": 25,
+      "durations": [
+        3,
+        12,
+        5,
+        1
+      ],
+      "eligibility": [
+        [
+          4
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "job": 0,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        4,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 55,
+      "durations": [
+        12,
+        14,
+        13,
+        8
+      ],
+      "eligibility": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "job": 1,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 40,
+      "durations": [
+        10,
+        3,
+        1,
+        20
+      ],
+      "eligibility": [
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "job": 2,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 43,
+      "durations": [
+        13,
+        2,
+        17,
+        5
+      ],
+      "eligibility": [
+        [
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "job": 3,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        3,
+        4,
+        1,
+        0
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 42,
+      "durations": [
+        3,
+        5,
+        15,
+        13
+      ],
+      "eligibility": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "job": 4,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        1,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 42,
+      "durations": [
+        1,
+        14,
+        14,
+        7
+      ],
+      "eligibility": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 5,
+      "origin": "fresh_frozen_generator",
+      "release": 0,
+      "route": [
+        1,
+        2,
+        4,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 60,
+      "durations": [
+        10,
+        3,
+        1,
+        20
+      ],
+      "eligibility": [
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "job": 6,
+      "origin": "synthetic_urgent_clone",
+      "release": 19,
+      "route": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "template_job": 2
+    }
+  ],
+  "machine_count": 5,
+  "ownership": "low_overlap",
+  "scenario_id": "S06_T_04_insertion_only_s1",
+  "size": 6,
+  "study_block": "small"
+}

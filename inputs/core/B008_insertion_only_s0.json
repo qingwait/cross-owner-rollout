@@ -1,0 +1,272 @@
+{
+  "base_instance_id": "B008",
+  "disturbance_type": "insertion_only",
+  "due_pressure": "tight",
+  "events": [
+    {
+      "id": "E02_ARRIVAL",
+      "job": 6,
+      "origin": "synthetic",
+      "time": 25,
+      "type": "arrival"
+    }
+  ],
+  "extensions_origin": "synthetic; not public/industrial observations",
+  "horizon_H0": 71,
+  "jobs": [
+    {
+      "agent": 0,
+      "due": 82,
+      "durations": [
+        20,
+        19,
+        19,
+        13
+      ],
+      "eligibility": [
+        [
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "job": 0,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        2,
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 23,
+      "durations": [
+        3,
+        4,
+        3,
+        10
+      ],
+      "eligibility": [
+        [
+          4
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "job": 1,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        4,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 49,
+      "durations": [
+        13,
+        4,
+        15,
+        10
+      ],
+      "eligibility": [
+        [
+          0
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2
+        ]
+      ],
+      "job": 2,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        0,
+        3,
+        4,
+        2
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 44,
+      "durations": [
+        2,
+        1,
+        18,
+        17
+      ],
+      "eligibility": [
+        [
+          0,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 3,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        4,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 33,
+      "durations": [
+        7,
+        3,
+        10,
+        8
+      ],
+      "eligibility": [
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "job": 4,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 48,
+      "durations": [
+        20,
+        7,
+        7,
+        7
+      ],
+      "eligibility": [
+        [
+          1
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "job": 5,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        1,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 49,
+      "durations": [
+        3,
+        4,
+        3,
+        10
+      ],
+      "eligibility": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "job": 6,
+      "origin": "synthetic_urgent_clone",
+      "release": 25,
+      "route": [
+        4,
+        1,
+        0,
+        2
+      ],
+      "template_job": 1
+    }
+  ],
+  "machine_count": 5,
+  "ownership": "LOW",
+  "scenario_id": "B008_insertion_only_s0",
+  "seed": 0,
+  "size": "small",
+  "source_scenario_id": "B008_LOW",
+  "source_sha256": "f5955bbe480412a3d2cd49f573ff0ddae1d2497b1f328c5822bb2dd3216b78d2",
+  "source_split": "dev",
+  "split": "development"
+}

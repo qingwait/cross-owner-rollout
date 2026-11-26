@@ -1,0 +1,433 @@
+{
+  "base_instance_id": "B049",
+  "disturbance_type": "failure_only",
+  "due_pressure": "tight",
+  "events": [
+    {
+      "id": "E01_FAILURE",
+      "machine": 1,
+      "origin": "synthetic",
+      "repair_end": 62,
+      "time": 38,
+      "type": "failure"
+    }
+  ],
+  "extensions_origin": "synthetic; not public/industrial observations",
+  "horizon_H0": 95,
+  "jobs": [
+    {
+      "agent": 0,
+      "due": 64,
+      "durations": [
+        9,
+        12,
+        6,
+        15,
+        13
+      ],
+      "eligibility": [
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "job": 0,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        3,
+        2,
+        4,
+        0,
+        1
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 48,
+      "durations": [
+        4,
+        18,
+        3,
+        7,
+        9
+      ],
+      "eligibility": [
+        [
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "job": 1,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        3,
+        1,
+        4,
+        0,
+        5
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 75,
+      "durations": [
+        9,
+        17,
+        16,
+        9,
+        14
+      ],
+      "eligibility": [
+        [
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "job": 2,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        2,
+        0,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 49,
+      "durations": [
+        14,
+        2,
+        10,
+        15,
+        1
+      ],
+      "eligibility": [
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "job": 3,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        1,
+        0,
+        4,
+        3,
+        5
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 61,
+      "durations": [
+        5,
+        10,
+        11,
+        20,
+        7
+      ],
+      "eligibility": [
+        [
+          2
+        ],
+        [
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 4,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        2,
+        5,
+        4,
+        0,
+        3
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 50,
+      "durations": [
+        4,
+        5,
+        2,
+        12,
+        20
+      ],
+      "eligibility": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ]
+      ],
+      "job": 5,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        5,
+        1,
+        4,
+        0,
+        3
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 81,
+      "durations": [
+        1,
+        19,
+        16,
+        18,
+        16
+      ],
+      "eligibility": [
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "job": 6,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        2,
+        3,
+        0,
+        4,
+        5
+      ]
+    },
+    {
+      "agent": 0,
+      "due": 87,
+      "durations": [
+        9,
+        13,
+        20,
+        14,
+        19
+      ],
+      "eligibility": [
+        [
+          0,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "job": 7,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        2,
+        3,
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 83,
+      "durations": [
+        11,
+        16,
+        16,
+        13,
+        16
+      ],
+      "eligibility": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          4
+        ]
+      ],
+      "job": 8,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        2,
+        0,
+        3,
+        5,
+        4
+      ]
+    },
+    {
+      "agent": 1,
+      "due": 63,
+      "durations": [
+        18,
+        1,
+        2,
+        13,
+        20
+      ],
+      "eligibility": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "job": 9,
+      "origin": "original_round2_observation",
+      "release": 0,
+      "route": [
+        0,
+        1,
+        4,
+        3,
+        2
+      ]
+    }
+  ],
+  "machine_count": 6,
+  "ownership": "LOW",
+  "scenario_id": "B049_failure_only_s1",
+  "seed": 1,
+  "size": "medium",
+  "source_scenario_id": "B049_LOW",
+  "source_sha256": "f5955bbe480412a3d2cd49f573ff0ddae1d2497b1f328c5822bb2dd3216b78d2",
+  "source_split": "dev",
+  "split": "development"
+}
